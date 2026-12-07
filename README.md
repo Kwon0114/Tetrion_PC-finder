@@ -1,4 +1,5 @@
 # Tetrion PC Finder
+https://kwon0114.github.io/Tetrion_PC-finder/
 
 Tetrion PC Finder는 테트리스 퍼펙트 클리어(PC) 해법과 구축(Build) 확률을 계산하는 단일 HTML 애플리케이션입니다. 보드 상태, 홀드, 회전 규칙, Next 큐를 입력하면 가능한 PC 해법·성공 확률·실패 큐·구축 확률을 계산합니다.
 
